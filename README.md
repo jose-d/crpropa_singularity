@@ -4,7 +4,7 @@ This repository contains a recipe to build an [Apptainer](https://apptainer.org/
 
 ## Using the Container
 
-A prebuilt container is available in the "releases" section.
+GitHub Actions publishes the verified `crpropa.sif` image and its SHA-256 checksum in Releases.
 
 To run our example Python app (`example.py`), use the following command:
 
@@ -42,4 +42,4 @@ Follow the [installation guide](https://apptainer.org/docs/admin/main/installati
 
 ## Additional Notes
 
-The container is currently based on the Rocky Linux 9 Docker image.
+The container builds CRPropa 3.3.1 on Rocky Linux 10. Run the **Build and Run Apptainer** workflow to build, test, and publish an image.
